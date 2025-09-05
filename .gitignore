@@ -1,0 +1,31 @@
+# 私有内容目录 (在独立的 diary-raw 仓库中管理)
+raw/
+processed/
+analysis/
+memories/
+
+# macOS 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+
+# 个人配置文件（如果有的话）
+config/personal.json
