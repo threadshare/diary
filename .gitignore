@@ -1,8 +1,13 @@
 # 私有内容目录 (在独立的 diary-raw 仓库中管理)
+# 注意：../diary-raw/ 在独立仓库中，不受此 .gitignore 影响
 raw/
 processed/
 analysis/
 memories/
+
+# 如果有人误将私有内容放在当前目录下，确保不会上传
+../diary-raw/
+diary-raw/
 
 # macOS 系统文件
 .DS_Store

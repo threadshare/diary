@@ -27,9 +27,9 @@
    - 以JSON格式输出分析结果
 
 3. **自动文件保存**
-   - 将原始内容保存到 `raw/YYYY-MM-DD.md`
-   - 将优化后内容保存到 `processed/YYYY-MM-DD.md`  
-   - 将分析结果保存到 `analysis/YYYY-MM-DD.json`
+   - 将原始内容保存到 `../diary-raw/raw/YYYY-MM-DD.md`
+   - 将优化后内容保存到 `../diary-raw/processed/YYYY-MM-DD.md`  
+   - 将分析结果保存到 `../diary-raw/analysis/YYYY-MM-DD.json`
 
 4. **输出格式**
    ```markdown
@@ -40,9 +40,9 @@
    [JSON格式的分析结果]
    
    ## 💾 已保存到
-   - 原始: raw/[日期].md
-   - 优化: processed/[日期].md  
-   - 分析: analysis/[日期].json
+   - 原始: ../diary-raw/raw/[日期].md
+   - 优化: ../diary-raw/processed/[日期].md  
+   - 分析: ../diary-raw/analysis/[日期].json
    ```
 
 ### 特殊指令识别
